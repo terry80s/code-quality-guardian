@@ -167,7 +167,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📧 Email: terry80s@example.com
+- 📧 Email: chenrukun80s@gmail.com
 - 🐛 Issues: [GitHub Issues](https://github.com/terry80s/code-quality-guardian/issues)
 - 💬 Discussions: [GitHub Discussions](https://github.com/terry80s/code-quality-guardian/discussions)
 
