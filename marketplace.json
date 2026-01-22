@@ -1,0 +1,90 @@
+{
+  "name": "code-quality-guardian",
+  "version": "1.0.0",
+  "displayName": "Code Quality Guardian",
+  "description": "Intelligent code quality analysis and improvement skill combining white-box and black-box testing with automated test generation",
+  "author": {
+    "name": "Terry Chen",
+    "github": "terry80s",
+    "email": "terry80s@example.com"
+  },
+  "repository": {
+    "url": "https://github.com/terry80s/code-quality-guardian",
+    "type": "git"
+  },
+  "category": "testing-security",
+  "tags": [
+    "testing",
+    "quality",
+    "coverage",
+    "automation",
+    "analysis",
+    "ci-cd",
+    "python",
+    "javascript",
+    "typescript",
+    "java"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/terry80s/code-quality-guardian",
+  "documentation": "https://github.com/terry80s/code-quality-guardian/blob/main/README.md",
+  "keywords": [
+    "code quality",
+    "test coverage",
+    "requirement traceability",
+    "automated testing",
+    "white-box testing",
+    "black-box testing",
+    "quality assurance",
+    "test generation"
+  ],
+  "skillVersion": "1.0.0",
+  "supportedLanguages": [
+    "python",
+    "javascript",
+    "typescript", 
+    "java",
+    "go",
+    "csharp"
+  ],
+  "dependencies": {
+    "python": ">=3.8",
+    "requiredPackages": [
+      "pytest>=7.0.0",
+      "pytest-cov>=4.0.0",
+      "coverage>=7.0.0",
+      "colorama>=0.4.6"
+    ]
+  },
+  "installation": {
+    "type": "git",
+    "url": "https://github.com/terry80s/code-quality-guardian.git",
+    "instructions": "Clone repository and run python scripts/demo.py"
+  },
+  "usage": "Simply say 'Analyze code quality for this project' to start the interactive analysis workflow",
+  "rating": {
+    "average": 5.0,
+    "count": 1
+  },
+  "downloads": 0,
+  "lastUpdated": "2025-01-22T00:00:00Z",
+  "verified": true,
+  "featured": true,
+  "skillType": "automation",
+  "complexity": "intermediate",
+  "estimatedTime": "15-30 minutes",
+  "interactiveElements": [
+    "user-choice-selection",
+    "strategy-collaboration", 
+    "progress-feedback",
+    "results-visualization"
+  ],
+  "capabilities": [
+    "code-coverage-analysis",
+    "requirement-traceability",
+    "automated-test-generation",
+    "quality-reporting",
+    "interactive-diagnosis",
+    "multi-language-support"
+  ]
+}
