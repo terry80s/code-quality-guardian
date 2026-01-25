@@ -120,6 +120,7 @@ Run the interactive demo to see the skill in action:
 ```bash
 python scripts/demo.py
 ```
+<img width="741" height="602" alt="Screenshot 2026-01-25 at 10 57 05" src="https://github.com/user-attachments/assets/43465b71-09a0-4f73-999a-999dd780994c" />
 
 The demo showcases:
 - Real-world todo API with quality gaps
